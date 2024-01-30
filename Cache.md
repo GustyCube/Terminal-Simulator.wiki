@@ -1,4 +1,3 @@
-# Cache
 Find all the information about what is being stored on your browser's cache.
 
 ## Clearing the cache
