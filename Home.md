@@ -1,0 +1,1 @@
+Welcome to the Terminal Simulator wiki! Terminal Simulator is a project of mine that combines linux, mac, and UNIX terminals, as well as some of my own commands. Check out the docs to get started. Go to here to see it live. 
